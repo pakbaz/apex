@@ -51,7 +51,7 @@ azure = [
     "azure-pricing-mcp[admin]",
 ]
 dev = [
-    "pytest>=8.3.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.24.0",
     "pytest-mock>=3.14.0",
     "mypy>=1.13.0",
